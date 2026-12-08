@@ -1,5 +1,5 @@
 const NEVAGATE_BASE = 'https://nevagate.anext.dev/v1';
-const DEFAULT_NEVAGATE_KEY = 'sk-nevagate-0a7e925323482ff6a735906475b3d527';
+const DEFAULT_NEVAGATE_KEY = 'sk-nevagate-620fa0cdf44f05349dcbc631e16f59b9';
 
 module.exports = async function handler(req, res) {
   // Enable CORS for client-side fetches
