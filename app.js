@@ -1,7 +1,7 @@
 (function () {
   // ── Constants ──────────────────────────────────────────────────────────────
   const DEFAULT_KEY = atob('QVEuQWI4Uk42S1JVS05HUm9qZlpYdnJBV1JiZld1MlNicld3YlZLdTlURnFDMEgwemQ4TWc=');
-  const DEFAULT_NEVAGATE_KEY = 'sk-nevagate-620fa0cdf44f05349dcbc631e16f59b9';
+  const DEFAULT_NEVAGATE_KEY = 'sk-nevagate-7ceb16377590edaae6c5e2d9079f5865';
   const DEFAULT_MODEL = 'auto';
   const NEVAGATE_PIN = '123123';
   const NEVAGATE_PIN_SESSION_KEY = 'loomtale_nevagate_unlocked';
